@@ -1,0 +1,8454 @@
+{
+ "format": "app-override.v1",
+ "source": "strong",
+ "servers": [
+  "cf.ttwaustrong.one",
+  "ttwaustrong.one",
+  "cf.ttwauiptv.live",
+  "ttwauiptv.live"
+ ],
+ "description": "Strong linear-sports epg_channel_id map keyed by Strong Xtream stream_id. Applied by TTW Player only when the signed-in server is a listed Strong host; other providers (B1G) use only the name fallback for blank/TS guide ids. Published with 1.1.1 on Dean's ship.",
+ "generated": "2026-11-16T08:19:48.794125+11:00",
+ "published": "2026-12-13",
+ "counts": {
+  "bot_overrides_in": 318,
+  "epgshare_proposed_in": 365,
+  "english_pass_in": 83,
+  "english_pass_added": 83,
+  "english_pass_same": 0,
+  "combined": 766,
+  "fills": 716,
+  "blank_catchall": 50,
+  "conflicts": 0,
+  "dropped_residual_ppv": 0,
+  "distinct_fill_ids": 401
+ },
+ "overrides": [
+  {
+   "stream_id": 1107121,
+   "name": "AL-VIP: A SPOR ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "A.Spor.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107134,
+   "name": "AL-VIP: K-SPORT 1 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "K-Sport.1.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107133,
+   "name": "AL-VIP: K-SPORT 2 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "K-Sport.2.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107132,
+   "name": "AL-VIP: K-SPORT 3 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "K-Sport.3.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107131,
+   "name": "AL-VIP: K-SPORT 4 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "K-Sport.4.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107123,
+   "name": "AL-VIP: KB PEJA ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "KB.Peja.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107140,
+   "name": "AL-VIP: SPORT 1 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.1.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107139,
+   "name": "AL-VIP: SPORT 2 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.2.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107138,
+   "name": "AL-VIP: SPORT 3 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.3.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107137,
+   "name": "AL-VIP: SPORT 4 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.4.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107136,
+   "name": "AL-VIP: SPORT 5 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.5.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107135,
+   "name": "AL-VIP: SPORT 6 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.6.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107130,
+   "name": "AL-VIP: SUPER SPORT 1 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.1.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107129,
+   "name": "AL-VIP: SUPER SPORT 2 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.2.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107128,
+   "name": "AL-VIP: SUPER SPORT 3 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.3.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107127,
+   "name": "AL-VIP: SUPER SPORT 4 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.4.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107126,
+   "name": "AL-VIP: SUPER SPORT 5 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.5.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107125,
+   "name": "AL-VIP: SUPER SPORT 6 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.6.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107124,
+   "name": "AL-VIP: SUPER SPORT 7 ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.7.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1107122,
+   "name": "AL-VIP: TRT SPOR ᴿᴬᵂ",
+   "category": "AL| ALBANIA SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "TRT.Spor.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588269,
+   "name": "AL: SUPER SPORT 1 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.1.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294788,
+   "name": "AL: SUPER SPORT 1 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.1.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588270,
+   "name": "AL: SUPER SPORT 2 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.2.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294789,
+   "name": "AL: SUPER SPORT 2 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.2.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588271,
+   "name": "AL: SUPER SPORT 3 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.3.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294790,
+   "name": "AL: SUPER SPORT 3 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.3.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588272,
+   "name": "AL: SUPER SPORT 4 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.4.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294791,
+   "name": "AL: SUPER SPORT 4 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.4.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588273,
+   "name": "AL: SUPER SPORT 5 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.5.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294792,
+   "name": "AL: SUPER SPORT 5 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.5.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588275,
+   "name": "AL: SUPER SPORT 6 4K",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.6.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294793,
+   "name": "AL: SUPER SPORT 6 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.6.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 294794,
+   "name": "AL: SUPER SPORT 7 HD",
+   "category": "AL| SPORT",
+   "old_epg_id": "",
+   "new_epg_id": "SuperSport.7.al",
+   "sources": [
+    "epgshare:epg_ripper_AL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 4352,
+   "name": "AR: Kuwait Sport 2 4K",
+   "category": "AR| KUWAIT 4K ▶ الكويت",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 277661,
+   "name": "AR: MBC+ POWER SPORT 4K ◉",
+   "category": "AR| MBC 4K",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 409259,
+   "name": "AT: ORF SPORT+ HD",
+   "category": "AT| AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "ORF.SPORT.at",
+   "sources": [
+    "epgshare:epg_ripper_AT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523279,
+   "name": "AT: ORF SPORT+ ᴿᴬᵂ",
+   "category": "AT| AUSTRIA ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "ORF.SPORT.at",
+   "sources": [
+    "epgshare:epg_ripper_AT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523227,
+   "name": "AT: SPORT 1 ᴿᴬᵂ",
+   "category": "AT| AUSTRIA ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT1.at",
+   "sources": [
+    "epgshare:epg_ripper_AT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523228,
+   "name": "AT: SPORT 1 ᴿᴬᵂ",
+   "category": "AT| AUSTRIA ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT1.at",
+   "sources": [
+    "epgshare:epg_ripper_AT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441310,
+   "name": "AU: ESPN 1 HD",
+   "category": "AU| AUSTRALIA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN.au",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441309,
+   "name": "AU: ESPN 2 HD",
+   "category": "AU| AUSTRALIA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN2.au",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441368,
+   "name": "AU: FOX CRICKET HD",
+   "category": "AU| AUSTRALIA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "NSW-SydneyFOXCRICKET.au",
+   "sources": [
+    "channel-list-bot:a-list+known-gap"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 852135,
+   "name": "AU: FOX CRICKET HD",
+   "category": "WT| WORLD CRICKET",
+   "old_epg_id": "",
+   "new_epg_id": "NSW-SydneyFOXCRICKET.au",
+   "sources": [
+    "channel-list-bot:a-list+known-gap"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441301,
+   "name": "AU: FOX SPORTS 507 HD",
+   "category": "AU| AUSTRALIA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "NSW-SydneyFOXSPORTSMORE.au",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1991705,
+   "name": "AZ: ESPN 2 ᴿᴬᵂ",
+   "category": "AFR| AZAM NETWORK",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN.2.HD.ng",
+   "sources": [
+    "epgshare:epg_ripper_NG1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441543,
+   "name": "BG: DIEMA SPORT 1 HD",
+   "category": "BG| BULGARIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DiemaSport.bg",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441542,
+   "name": "BG: DIEMA SPORT 2",
+   "category": "BG| BULGARIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DiemaSport2.bg",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441541,
+   "name": "BG: DIEMA SPORT 2 HD",
+   "category": "BG| BULGARIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DiemaSport2.bg",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441459,
+   "name": "BG: DIEMA SPORT 3 HD",
+   "category": "BG| BULGARIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DiemaSport3.bg",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 441430,
+   "name": "BG: MAX SPORT 2 HD",
+   "category": "BG| BULGARIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "MAXSport2.bg",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 439235,
+   "name": "BR: BAND SPORTS",
+   "category": "BR| BRAZIL ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Band.Sports.br",
+   "sources": [
+    "epgshare:epg_ripper_BR2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 852136,
+   "name": "CA: ATN SPORTS",
+   "category": "WT| WORLD CRICKET",
+   "old_epg_id": "",
+   "new_epg_id": "ATN.Sports.ca",
+   "sources": [
+    "epgshare:epg_ripper_ASIANTELEVISION1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1044084,
+   "name": "CA: TVA SPORTS 2 HD",
+   "category": "CA| CANADA ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "TVA.Sports.2.HD.ca2",
+   "sources": [
+    "epgshare:epg_ripper_CA2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791621,
+   "name": "CH: BLUE SPORT 1 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.1.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791620,
+   "name": "CH: BLUE SPORT 1 ᴅᴇ ᴜʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BlueSport1Live.ch",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562435,
+   "name": "CH: BLUE SPORT 1 ᴿᴬᵂ",
+   "category": "CH| BLUE SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BlueSport1Live.ch",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791606,
+   "name": "CH: BLUE SPORT 10 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.10.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791605,
+   "name": "CH: BLUE SPORT 11 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.11.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791604,
+   "name": "CH: BLUE SPORT 12 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.12.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791603,
+   "name": "CH: BLUE SPORT 13 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.13.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791602,
+   "name": "CH: BLUE SPORT 14 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.14.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791601,
+   "name": "CH: BLUE SPORT 15 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.15.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791600,
+   "name": "CH: BLUE SPORT 16 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.16.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791599,
+   "name": "CH: BLUE SPORT 17 [LIVE] ʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.17.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791617,
+   "name": "CH: BLUE SPORT 2 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.2.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791618,
+   "name": "CH: BLUE SPORT 2 ᴅᴇ ᴜʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BlueSport2.ch",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562434,
+   "name": "CH: BLUE SPORT 2 ᴿᴬᵂ",
+   "category": "CH| BLUE SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BlueSport2.ch",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791614,
+   "name": "CH: BLUE SPORT 3 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.3.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791612,
+   "name": "CH: BLUE SPORT 4 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.4.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791611,
+   "name": "CH: BLUE SPORT 5 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.5.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791610,
+   "name": "CH: BLUE SPORT 6 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.6.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791609,
+   "name": "CH: BLUE SPORT 7 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.7.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791608,
+   "name": "CH: BLUE SPORT 8 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.8.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791607,
+   "name": "CH: BLUE SPORT 9 [LIVE] ꜰʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.9.Live.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791619,
+   "name": "CH: BLUE SPORT D1 ᴅᴇ ғʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.D.1.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1791616,
+   "name": "CH: BLUE SPORT D2 ᴅᴇ ғʜᴅ",
+   "category": "CH| BLUE SPORT DIRECT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "blue.Sport.D.2.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1887140,
+   "name": "CH: MY SPORTS EDGE ᴿᴬᵂ",
+   "category": "CH| MYSPORTS ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "MySports.EDGE.ch",
+   "sources": [
+    "epgshare:epg_ripper_CH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 609313,
+   "name": "CO: CLARO SPORTS",
+   "category": "LA| COLOMBIA",
+   "old_epg_id": "",
+   "new_epg_id": "CLAROSPORTS..uy",
+   "sources": [
+    "epgshare:epg_ripper_UY1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 609311,
+   "name": "CO: CLARO SPORTS HD",
+   "category": "LA| COLOMBIA",
+   "old_epg_id": "",
+   "new_epg_id": "CLAROSPORTS..uy",
+   "sources": [
+    "epgshare:epg_ripper_UY1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 842674,
+   "name": "CY: CABLENET SPORT 3 ᴴᴰ ◉",
+   "category": "CY| CYTAVISION ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 842678,
+   "name": "CY: CYTAVISION SPORT 7 ᴴᴰ ◉",
+   "category": "CY| CYTAVISION ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1118017,
+   "name": "CY: CYTAVISION SPORT 8 ᴴᴰ ◉",
+   "category": "CY| CYTAVISION ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 842685,
+   "name": "CY: CYTAVISION SPORT PREMIERE LEAGUE ᴴᴰ ◉",
+   "category": "CY| CYTAVISION ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 842677,
+   "name": "CY: CYTAVISION SPORT ᵁᴴᴰ ◉",
+   "category": "CY| CYTAVISION ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1819031,
+   "name": "CZ: ARENA SPORT 1 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Arena.Sport.1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819030,
+   "name": "CZ: ARENA SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Arena.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819026,
+   "name": "CZ: CANAL+ SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819025,
+   "name": "CZ: CANAL+ SPORT 4 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.4.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819024,
+   "name": "CZ: CANAL+ SPORT 5 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.5.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819023,
+   "name": "CZ: CANAL+ SPORT 6 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.6.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819022,
+   "name": "CZ: CANAL+ SPORT 7 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.7.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819021,
+   "name": "CZ: CANAL+ SPORT 8 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.8.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819027,
+   "name": "CZ: CANAL+ SPORT ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Canal+.Sport.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819019,
+   "name": "CZ: CT SPORT ʰᵉᵛᶜ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ČT.sport.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819020,
+   "name": "CZ: CT SPORT ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ČT.sport.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819076,
+   "name": "CZ: NOVA SPORT 1 ʰᵉᵛᶜ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819077,
+   "name": "CZ: NOVA SPORT 1 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819074,
+   "name": "CZ: NOVA SPORT 2 ʰᵉᵛᶜ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819075,
+   "name": "CZ: NOVA SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819073,
+   "name": "CZ: NOVA SPORT 3 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.3.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819072,
+   "name": "CZ: NOVA SPORT 4 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.4.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819071,
+   "name": "CZ: NOVA SPORT 5 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.5.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819070,
+   "name": "CZ: NOVA SPORT 6 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Nova.Sport.6.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819018,
+   "name": "CZ: ONEPLAY SPORT 1 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Oneplay.Sport.1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819017,
+   "name": "CZ: ONEPLAY SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Oneplay.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819016,
+   "name": "CZ: ONEPLAY SPORT 3 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Oneplay.Sport.3.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819015,
+   "name": "CZ: ONEPLAY SPORT 4 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Oneplay.Sport.4.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819014,
+   "name": "CZ: PREMIER SPORT 1 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "PREMIER.SPORT.1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819013,
+   "name": "CZ: PREMIER SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Premier.Sport.2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819012,
+   "name": "CZ: PREMIER SPORT 3 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Premier.Sport.3.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819007,
+   "name": "CZ: SPORT 1 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819008,
+   "name": "CZ: SPORT 1 ᴿᴬᵂ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport1.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819005,
+   "name": "CZ: SPORT 2 ʰᵉᵛᶜ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819006,
+   "name": "CZ: SPORT 2 ᴴᴰ",
+   "category": "CZ| CZECH REPUBLIC ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport2.cz",
+   "sources": [
+    "epgshare:epg_ripper_CZ1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1467819,
+   "name": "DE: DAZN 1 ᴴᴰ (720P)",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "dazn1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1467813,
+   "name": "DE: DAZN 1 ᴿᴬᵂ",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "dazn1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1467816,
+   "name": "DE: DAZN 2 ᴴᴰ (720P)",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "dazn2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1467812,
+   "name": "DE: DAZN 2 ᴿᴬᵂ",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "dazn2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2046297,
+   "name": "DE: MS SPORT ᴿᴬᵂ",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "MS.Sport.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617282,
+   "name": "DE: SKY SPORT AUSTRIA 1 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324778,
+   "name": "DE: SKY SPORT AUSTRIA 1 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324779,
+   "name": "DE: SKY SPORT AUSTRIA 1 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617279,
+   "name": "DE: SKY SPORT AUSTRIA 2 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324776,
+   "name": "DE: SKY SPORT AUSTRIA 2 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324777,
+   "name": "DE: SKY SPORT AUSTRIA 2 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617276,
+   "name": "DE: SKY SPORT AUSTRIA 3 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324774,
+   "name": "DE: SKY SPORT AUSTRIA 3 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324775,
+   "name": "DE: SKY SPORT AUSTRIA 3 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617273,
+   "name": "DE: SKY SPORT AUSTRIA 4 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport4.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324772,
+   "name": "DE: SKY SPORT AUSTRIA 4 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport4.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324773,
+   "name": "DE: SKY SPORT AUSTRIA 4 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport4.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617270,
+   "name": "DE: SKY SPORT AUSTRIA 5 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.5.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324770,
+   "name": "DE: SKY SPORT AUSTRIA 5 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.5.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324771,
+   "name": "DE: SKY SPORT AUSTRIA 5 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.5.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617267,
+   "name": "DE: SKY SPORT AUSTRIA 6 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.6.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324768,
+   "name": "DE: SKY SPORT AUSTRIA 6 ᴴᴰ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.6.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1324769,
+   "name": "DE: SKY SPORT AUSTRIA 6 ᴿᴬᵂ",
+   "category": "DE| SKY SPORT AUSTRIA ⁴ᴷ & INF",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.6.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 617264,
+   "name": "DE: SKY SPORT AUSTRIA 7 HD (720P)",
+   "category": "DE| SKY SPORT AUSTRIA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.7.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562676,
+   "name": "DE: SKY SPORT BUNDESLIGA 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562675,
+   "name": "DE: SKY SPORT BUNDESLIGA 3 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562671,
+   "name": "DE: SKY SPORT BUNDESLIGA 7 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport7.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 479814,
+   "name": "DE: SKY SPORT BUNDESLIGA ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "DE| BUNDESLIGA HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkyBundesligaUHD.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 479824,
+   "name": "DE: SKY SPORT GOLF HD (720P)",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Golf.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 479821,
+   "name": "DE: SKY SPORT MIX HD (720P)",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Mix.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 479818,
+   "name": "DE: SKY SPORT PREMIER LEAGUE HD (720P)",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Premier.League.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686545,
+   "name": "DE: SKY SPORT TENNIS HD (720P)",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportTennis.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686546,
+   "name": "DE: SKY SPORT TENNIS HD (SAT)",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportTennis.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686547,
+   "name": "DE: SKY SPORT TENNIS HEVC",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportTennis.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562667,
+   "name": "DE: SPORT 1 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.1.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562658,
+   "name": "DE: SPORT 10 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.10.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562657,
+   "name": "DE: SPORT 11 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.11.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562656,
+   "name": "DE: SPORT 12 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.12.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562655,
+   "name": "DE: SPORT 13 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.13.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562654,
+   "name": "DE: SPORT 14 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.14.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562653,
+   "name": "DE: SPORT 15 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.15.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562652,
+   "name": "DE: SPORT 16 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.16.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562651,
+   "name": "DE: SPORT 17 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.17.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562650,
+   "name": "DE: SPORT 18 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.18.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562666,
+   "name": "DE: SPORT 2 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.2.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562665,
+   "name": "DE: SPORT 3 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.3.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562664,
+   "name": "DE: SPORT 4 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.4.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562663,
+   "name": "DE: SPORT 5 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.5.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562662,
+   "name": "DE: SPORT 6 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.6.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562661,
+   "name": "DE: SPORT 7 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.7.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562660,
+   "name": "DE: SPORT 8 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.8.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562659,
+   "name": "DE: SPORT 9 - MY TEAM TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.9.-.myTeamTV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 480024,
+   "name": "DE: SPORT1+ HD",
+   "category": "DE| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sport1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 380129,
+   "name": "DE: Sky Sport Bundesliga HEVC",
+   "category": "DE| SKY HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "SkyBundesligaUHD.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 380134,
+   "name": "DE: Sky Sport Golf HEVC",
+   "category": "DE| SKY HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Golf.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 380133,
+   "name": "DE: Sky Sport Mix HEVC",
+   "category": "DE| SKY HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Mix.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 380132,
+   "name": "DE: Sky Sport Premier League HEVC",
+   "category": "DE| SKY HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Premier.League.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1027287,
+   "name": "DK: TV 2 SPORT X ᴿᴬᵂ ⁵⁰ᶠᵖˢ",
+   "category": "DK| PLAY TV2 ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "tv2sportx.dk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1027288,
+   "name": "DK: TV 2 SPORT ᴿᴬᵂ ⁵⁰ᶠᵖˢ",
+   "category": "DK| PLAY TV2 ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "tv2sport.dk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839978,
+   "name": "ES: DAZN LA LIGA 2 SD",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.LaLiga.2.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839981,
+   "name": "ES: DAZN LA LIGA 2 ᴴᴰ",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.LaLiga.2.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839971,
+   "name": "ES: DAZN LA LIGA 2 ᵁᴴᴰ",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.LaLiga.2.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839979,
+   "name": "ES: DAZN LA LIGA SD",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "daznlaliga.es",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839973,
+   "name": "ES: DAZN LA LIGA ʰᵉᵛᶜ",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "daznlaliga.es",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 839972,
+   "name": "ES: DAZN LA LIGA ᵁᴴᴰ",
+   "category": "ES| DAZN LA LIGA VIP",
+   "old_epg_id": "",
+   "new_epg_id": "daznlaliga.es",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2140546,
+   "name": "ES: LALIGA TV HYPERMOTION SD",
+   "category": "ES| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "LaLiga.TV.Hypermotion.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2140542,
+   "name": "ES: LALIGA TV HYPERMOTION ᴴᴰ",
+   "category": "ES| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "LaLiga.TV.Hypermotion.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2140550,
+   "name": "ES: LALIGA TV HYPERMOTION ᴿᴬᵂ",
+   "category": "ES| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "LaLiga.TV.Hypermotion.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 106921,
+   "name": "FR: AB1 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "AB1.fr",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 207148,
+   "name": "FR: AB1 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "AB1.fr",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 107005,
+   "name": "FR: BEIN SPORTS 1 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.1.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849072,
+   "name": "FR: BEIN SPORTS 1 HD",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.1.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 107006,
+   "name": "FR: BEIN SPORTS 2 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849071,
+   "name": "FR: BEIN SPORTS 2 HD",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 107007,
+   "name": "FR: BEIN SPORTS 3 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849070,
+   "name": "FR: BEIN SPORTS 3 HD",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849069,
+   "name": "FR: BEIN SPORTS MAX 10",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.10.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849068,
+   "name": "FR: BEIN SPORTS MAX 4",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425621,
+   "name": "FR: BEIN SPORTS MAX 4 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849067,
+   "name": "FR: BEIN SPORTS MAX 5",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.5.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425622,
+   "name": "FR: BEIN SPORTS MAX 5 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.5.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849066,
+   "name": "FR: BEIN SPORTS MAX 6",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.6.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425623,
+   "name": "FR: BEIN SPORTS MAX 6 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.6.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849065,
+   "name": "FR: BEIN SPORTS MAX 7",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.7.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425624,
+   "name": "FR: BEIN SPORTS MAX 7 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.7.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849064,
+   "name": "FR: BEIN SPORTS MAX 8",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.8.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425625,
+   "name": "FR: BEIN SPORTS MAX 8 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.8.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849063,
+   "name": "FR: BEIN SPORTS MAX 9",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.9.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425626,
+   "name": "FR: BEIN SPORTS MAX 9 HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.MAX.9.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 599983,
+   "name": "FR: CANAL+ SPORT 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "canalplussport.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 207154,
+   "name": "FR: CANAL+ SPORT HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "canalplussport.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1849032,
+   "name": "FR: CANAL+SPORT HD",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "canalplussport.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 106946,
+   "name": "FR: EUROSPORT 1 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "eurosport1.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 207225,
+   "name": "FR: EUROSPORT 1 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "eurosport1.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 106947,
+   "name": "FR: EUROSPORT 2 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "eurosport2.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 207224,
+   "name": "FR: EUROSPORT 2 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "eurosport2.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 207223,
+   "name": "FR: INFOSPORT+ HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Infosport+.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220898,
+   "name": "FR: Infosport HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Infosport+.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 696383,
+   "name": "FR: OL TV 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "OLTV.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 107008,
+   "name": "FR: RMC SPORT 1 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "rmcsport1.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 106913,
+   "name": "FR: RMC SPORT 1 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "rmcsport1.fr",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 425611,
+   "name": "FR: RMC Sport Access HEVC",
+   "category": "FR| FRANCE HEVC VIP",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Access.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220889,
+   "name": "FR: RMC Sport Live 2 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220901,
+   "name": "FR: RMC Sport Live 2 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220890,
+   "name": "FR: RMC Sport Live 3 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220900,
+   "name": "FR: RMC Sport Live 3 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220891,
+   "name": "FR: RMC Sport Live 4 4K",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220939,
+   "name": "FR: RMC Sport Live 4 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1848960,
+   "name": "FR: SPORT EN FRANCE",
+   "category": "FR| CARIBBEAN HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sport.en.France.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220942,
+   "name": "FR: beIN SPORTS 1 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.1.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220941,
+   "name": "FR: beIN SPORTS 2 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 220940,
+   "name": "FR: beIN SPORTS 3 HD",
+   "category": "FR| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.SPORTS.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1677870,
+   "name": "GO: M+ LALIGA TV 4 ᴿᴬᵂ",
+   "category": "ES| ORANGE SPORTS ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "M+.LALIGA.TV.4.es",
+   "sources": [
+    "epgshare:epg_ripper_ES1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153202,
+   "name": "GR: ANT1+ SPORTS 1 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153201,
+   "name": "GR: ANT1+ SPORTS 2 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153200,
+   "name": "GR: ANT1+ SPORTS 3 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153199,
+   "name": "GR: ERT SPORTS 1 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153198,
+   "name": "GR: ERT SPORTS 2 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153197,
+   "name": "GR: ERT SPORTS 3 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153196,
+   "name": "GR: ERT SPORTS 4 ᴿᴬᵂ ᴾᴾⱽ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153209,
+   "name": "GR: EUROSPORT 3 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153208,
+   "name": "GR: EUROSPORT 4 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153207,
+   "name": "GR: EUROSPORT 5 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153206,
+   "name": "GR: EUROSPORT 6 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153205,
+   "name": "GR: EUROSPORT 7 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153204,
+   "name": "GR: EUROSPORT 8 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153203,
+   "name": "GR: EUROSPORT 9 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153191,
+   "name": "GR: LIVESPORTS CHANNEL ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153127,
+   "name": "GR: MAGENTA SPORT 1 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.1.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153137,
+   "name": "GR: MAGENTA SPORT 1 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.1.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153116,
+   "name": "GR: MAGENTA SPORT 1 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.1.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153126,
+   "name": "GR: MAGENTA SPORT 2 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.2.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153136,
+   "name": "GR: MAGENTA SPORT 2 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.2.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153115,
+   "name": "GR: MAGENTA SPORT 2 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.2.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153125,
+   "name": "GR: MAGENTA SPORT 3 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.3.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153135,
+   "name": "GR: MAGENTA SPORT 3 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.3.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153114,
+   "name": "GR: MAGENTA SPORT 3 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.3.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153124,
+   "name": "GR: MAGENTA SPORT 4 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.4.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153134,
+   "name": "GR: MAGENTA SPORT 4 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.4.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153113,
+   "name": "GR: MAGENTA SPORT 4 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.4.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153123,
+   "name": "GR: MAGENTA SPORT 5 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.5.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153133,
+   "name": "GR: MAGENTA SPORT 5 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.5.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153112,
+   "name": "GR: MAGENTA SPORT 5 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.5.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153122,
+   "name": "GR: MAGENTA SPORT 6 SD",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.6.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153132,
+   "name": "GR: MAGENTA SPORT 6 ᴴᴰ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.6.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153111,
+   "name": "GR: MAGENTA SPORT 6 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.6.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153110,
+   "name": "GR: MAGENTA SPORT 7 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.7.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153109,
+   "name": "GR: MAGENTA SPORT 8 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.8.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153108,
+   "name": "GR: MAGENTA SPORT 9 ᴿᴬᵂ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.9.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153121,
+   "name": "GR: MAGENTA SPORT ⁴ᴷ ³⁸⁴⁰ᴾ",
+   "category": "GR| MAGENTA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Magenta.Sport.4K.gr",
+   "sources": [
+    "epgshare:epg_ripper_GR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2153186,
+   "name": "GR: NOVA SPORTS START ᴴᴰ ◉",
+   "category": "GR| NOVA/SPORTS  ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153190,
+   "name": "GR: RACING CHANNEL ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153195,
+   "name": "GR: SPORT PLUS ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153194,
+   "name": "GR: VIRTUAL GAMES 1 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153193,
+   "name": "GR: VIRTUAL GAMES 2 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2153192,
+   "name": "GR: VIRTUAL GAMES 3 ᴿᴬᵂ ◉",
+   "category": "GR| ΑΘΛΗΤΙΚΑ/SPORTS ⱽᴵᴾ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 791012,
+   "name": "HK: NOW SPORTS 4 4K",
+   "category": "HK| HONGKONG 4K/HD",
+   "old_epg_id": "",
+   "new_epg_id": "Now.Sports.4.hk",
+   "sources": [
+    "epgshare:epg_ripper_HK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 791011,
+   "name": "HK: NOW SPORTS 5 4K",
+   "category": "HK| HONGKONG 4K/HD",
+   "old_epg_id": "",
+   "new_epg_id": "Now.Sports.5.hk",
+   "sources": [
+    "epgshare:epg_ripper_HK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 791010,
+   "name": "HK: NOW SPORTS 6 4K",
+   "category": "HK| HONGKONG 4K/HD",
+   "old_epg_id": "",
+   "new_epg_id": "Now.Sports.6.hk",
+   "sources": [
+    "epgshare:epg_ripper_HK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 791009,
+   "name": "HK: NOW SPORTS 7 4K",
+   "category": "HK| HONGKONG 4K/HD",
+   "old_epg_id": "",
+   "new_epg_id": "Now.Sports.7.hk",
+   "sources": [
+    "epgshare:epg_ripper_HK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 791025,
+   "name": "HK: NOW SPORTS PRIME 4K",
+   "category": "HK| HONGKONG 4K/HD",
+   "old_epg_id": "",
+   "new_epg_id": "Now.Sports.Prime.hk",
+   "sources": [
+    "epgshare:epg_ripper_HK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562950,
+   "name": "HR: ARENA ESPORT ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Arena.Esport.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562949,
+   "name": "HR: ARENA FIGHT ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Arena.Fight.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 536177,
+   "name": "HR: Arena Sport 9 4K",
+   "category": "HR| CROATIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Arena.Sport.9.HD.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 155739,
+   "name": "HR: Euro Sport 1 HD",
+   "category": "HR| CROATIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Eurosport.1.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 155740,
+   "name": "HR: Euro Sport 2 HD",
+   "category": "HR| CROATIA ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Eurosport.2.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562948,
+   "name": "HR: SPORT SKA TV ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sportska.TV.hr",
+   "sources": [
+    "epgshare:epg_ripper_HR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1789907,
+   "name": "IL: YES SPORT 5 GOLD ᴿᴬᵂ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789908,
+   "name": "IL: YES SPORT 5 LIVE ᴿᴬᵂ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789918,
+   "name": "IL: YES SPORT 5 MAX ᴴᴰ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789910,
+   "name": "IL: YES SPORT 5 MAX ᴿᴬᵂ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789905,
+   "name": "IL: YES SPORT 5 ᴴᴰ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789906,
+   "name": "IL: YES SPORT 5 ᴿᴬᵂ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789919,
+   "name": "IL: YES SPORT 6 ᴴᴰ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1789913,
+   "name": "IL: YES SPORT 6 ᴿᴬᵂ ◉",
+   "category": "IL| HEBREW ⱽᴵᴾ ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 351695,
+   "name": "IT: EQU TV 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "EQUtv.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562645,
+   "name": "IT: GF VIP REGIA 1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "GF.VIP.-.Regia.1.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562644,
+   "name": "IT: GF VIP REGIA 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "GF.VIP.-.Regia.2.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562643,
+   "name": "IT: GF VIP UN-ORA FA ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "GF.VIP.-.Un’ora.fa.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284683,
+   "name": "IT: SKY SPORT 24 4K",
+   "category": "IT| PLATINUM TV UHD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport24.it",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284843,
+   "name": "IT: SKY SPORT 24 HEVC",
+   "category": "IT| GOLD TV HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport24.it",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284682,
+   "name": "IT: SKY SPORT 24 UHD",
+   "category": "IT| PLATINUM TV UHD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport24.it",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562642,
+   "name": "IT: SKY SPORT 24 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport24.it",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284705,
+   "name": "IT: SKY SPORT CALCIO 4K",
+   "category": "IT| PLATINUM TV UHD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285232,
+   "name": "IT: SKY SPORT CALCIO 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285233,
+   "name": "IT: SKY SPORT CALCIO HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284850,
+   "name": "IT: SKY SPORT CALCIO HEVC",
+   "category": "IT| GOLD TV HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285234,
+   "name": "IT: SKY SPORT CALCIO SD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284704,
+   "name": "IT: SKY SPORT CALCIO UHD",
+   "category": "IT| PLATINUM TV UHD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Calcio.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285220,
+   "name": "IT: SKY SPORT F1 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportF1.it",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562628,
+   "name": "IT: SKY SPORT GOLF ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Golf.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285260,
+   "name": "IT: SKY SPORT HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.4K.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492147,
+   "name": "IT: SKY SPORT LEGEND 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Legend.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492146,
+   "name": "IT: SKY SPORT LEGEND HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Legend.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492145,
+   "name": "IT: SKY SPORT LEGEND SD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Legend.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707917,
+   "name": "IT: SKY SPORT MAX 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Max.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707916,
+   "name": "IT: SKY SPORT MAX HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Max.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707915,
+   "name": "IT: SKY SPORT MAX SD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Max.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492150,
+   "name": "IT: SKY SPORT MIX 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Mix.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492149,
+   "name": "IT: SKY SPORT MIX HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Mix.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1492148,
+   "name": "IT: SKY SPORT MIX SD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Mix.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285216,
+   "name": "IT: SKY SPORT TENNIS 4K",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686543,
+   "name": "IT: SKY SPORT TENNIS 4K",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285218,
+   "name": "IT: SKY SPORT TENNIS HD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686541,
+   "name": "IT: SKY SPORT TENNIS HD",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284838,
+   "name": "IT: SKY SPORT TENNIS HEVC",
+   "category": "IT| GOLD TV HEVC",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 285217,
+   "name": "IT: SKY SPORT TENNIS SD",
+   "category": "IT| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 686542,
+   "name": "IT: SKY SPORT TENNIS SD",
+   "category": "TS| TENNIS LIVE",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Tennis.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 284680,
+   "name": "IT: SPORT ITALIA 4K",
+   "category": "IT| PLATINUM TV UHD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Sportitalia.HD.it",
+   "sources": [
+    "epgshare:epg_ripper_IT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562503,
+   "name": "LV: EURO SPORT 1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Eurosport.1.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562502,
+   "name": "LV: EURO SPORT 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Eurosport.2.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562493,
+   "name": "LV: FIGHT SPORTS ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "FIGHT.SPORTS.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562501,
+   "name": "LV: GO3 SPORT 1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Go3.Sport.1.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562500,
+   "name": "LV: GO3 SPORT 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Go3.Sport.2.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562499,
+   "name": "LV: GO3 SPORT 3 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Go3.Sport.3.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562498,
+   "name": "LV: GO3 SPORT OPEN ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Go3.Sport.Open.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562497,
+   "name": "LV: SETANTA SPORTS 1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Setanta.Sports.1.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562496,
+   "name": "LV: SETANTA SPORTS 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Setanta.Sports.2.HD.lv",
+   "sources": [
+    "epgshare:epg_ripper_LV1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2095570,
+   "name": "MX: FOX SPORTS PREMIUM",
+   "category": "MX| MEXICO",
+   "old_epg_id": "",
+   "new_epg_id": "FOX.SPORTS.PREMIUM.mx",
+   "sources": [
+    "epgshare:epg_ripper_MX1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607678,
+   "name": "NBA: ATLANTA HAWKS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "AtlantaHawks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633410,
+   "name": "NBA: ATLANTA HAWKS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "AtlantaHawks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633411,
+   "name": "NBA: ATLANTA HAWKS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "AtlantaHawks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607676,
+   "name": "NBA: BROOKLYN NETS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "BrooklynNets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633406,
+   "name": "NBA: BROOKLYN NETS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "BrooklynNets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633407,
+   "name": "NBA: BROOKLYN NETS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "BrooklynNets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607675,
+   "name": "NBA: CHARLOTTE HORNETS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "CharlotteHornets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633404,
+   "name": "NBA: CHARLOTTE HORNETS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "CharlotteHornets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633405,
+   "name": "NBA: CHARLOTTE HORNETS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "CharlotteHornets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607674,
+   "name": "NBA: CHICAGO BULLS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ChicagoBulls.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633402,
+   "name": "NBA: CHICAGO BULLS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ChicagoBulls.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633403,
+   "name": "NBA: CHICAGO BULLS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ChicagoBulls.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607673,
+   "name": "NBA: CLEVELAND CAVALIERS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ClevelandCavaliers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633400,
+   "name": "NBA: CLEVELAND CAVALIERS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ClevelandCavaliers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633401,
+   "name": "NBA: CLEVELAND CAVALIERS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "ClevelandCavaliers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607672,
+   "name": "NBA: DALLAS MAVERICKS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DallasMavericks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633398,
+   "name": "NBA: DALLAS MAVERICKS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DallasMavericks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633399,
+   "name": "NBA: DALLAS MAVERICKS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DallasMavericks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607671,
+   "name": "NBA: DENVER NUGGETS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DenverNuggets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633396,
+   "name": "NBA: DENVER NUGGETS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DenverNuggets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633397,
+   "name": "NBA: DENVER NUGGETS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DenverNuggets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607670,
+   "name": "NBA: DETROIT PISTONS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DetroitPistons.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633394,
+   "name": "NBA: DETROIT PISTONS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DetroitPistons.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633395,
+   "name": "NBA: DETROIT PISTONS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "DetroitPistons.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607669,
+   "name": "NBA: GOLDEN STATE WARRIORS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "GoldenStateWarriors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633392,
+   "name": "NBA: GOLDEN STATE WARRIORS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "GoldenStateWarriors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633393,
+   "name": "NBA: GOLDEN STATE WARRIORS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "GoldenStateWarriors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607668,
+   "name": "NBA: HOUSTON ROCKETS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "HoustonRockets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633390,
+   "name": "NBA: HOUSTON ROCKETS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "HoustonRockets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633391,
+   "name": "NBA: HOUSTON ROCKETS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "HoustonRockets.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607667,
+   "name": "NBA: INDIANA PACERS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "IndianaPacers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633388,
+   "name": "NBA: INDIANA PACERS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "IndianaPacers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633389,
+   "name": "NBA: INDIANA PACERS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "IndianaPacers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607665,
+   "name": "NBA: LOS ANGELES LAKERS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "LosAngelesLakers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633374,
+   "name": "NBA: LOS ANGELES LAKERS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "LosAngelesLakers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633375,
+   "name": "NBA: LOS ANGELES LAKERS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "LosAngelesLakers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607664,
+   "name": "NBA: MEMPHIS GRIZZLIES",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MemphisGrizzlies.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633372,
+   "name": "NBA: MEMPHIS GRIZZLIES SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MemphisGrizzlies.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633373,
+   "name": "NBA: MEMPHIS GRIZZLIES ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MemphisGrizzlies.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607663,
+   "name": "NBA: MIAMI HEAT",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MiamiHeat.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633370,
+   "name": "NBA: MIAMI HEAT SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MiamiHeat.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633371,
+   "name": "NBA: MIAMI HEAT ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MiamiHeat.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607662,
+   "name": "NBA: MILWAUKEE BUCKS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MilwaukeeBucks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633368,
+   "name": "NBA: MILWAUKEE BUCKS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MilwaukeeBucks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633369,
+   "name": "NBA: MILWAUKEE BUCKS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MilwaukeeBucks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607661,
+   "name": "NBA: MINNESOTA TIMBERWOLVES",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MinnesotaTimberwolves.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633366,
+   "name": "NBA: MINNESOTA TIMBERWOLVES SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MinnesotaTimberwolves.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633367,
+   "name": "NBA: MINNESOTA TIMBERWOLVES ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MinnesotaTimberwolves.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607602,
+   "name": "NBA: NBA TV HD",
+   "category": "US| NBA PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 616097,
+   "name": "NBA: NBA TV HD",
+   "category": "US| NBA PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607660,
+   "name": "NBA: NEW ORLEANS PELICANS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NewOrleansPelicans.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633364,
+   "name": "NBA: NEW ORLEANS PELICANS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NewOrleansPelicans.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633365,
+   "name": "NBA: NEW ORLEANS PELICANS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NewOrleansPelicans.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607659,
+   "name": "NBA: NEW YORK KNICKS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NewYorkKnicks.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607658,
+   "name": "NBA: OKLAHOMA CITY THUNDER",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OklahomaCityThunder.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633360,
+   "name": "NBA: OKLAHOMA CITY THUNDER SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OklahomaCityThunder.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633361,
+   "name": "NBA: OKLAHOMA CITY THUNDER ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OklahomaCityThunder.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607657,
+   "name": "NBA: ORLANDO MAGIC",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OrlandoMagic.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633358,
+   "name": "NBA: ORLANDO MAGIC SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OrlandoMagic.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633359,
+   "name": "NBA: ORLANDO MAGIC ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "OrlandoMagic.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607656,
+   "name": "NBA: PHILADELPHIA 76ERS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "Philadelphia76ers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633356,
+   "name": "NBA: PHILADELPHIA 76ERS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "Philadelphia76ers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633357,
+   "name": "NBA: PHILADELPHIA 76ERS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "Philadelphia76ers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607655,
+   "name": "NBA: PHOENIX SUNS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PhoenixSuns.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633354,
+   "name": "NBA: PHOENIX SUNS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PhoenixSuns.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633355,
+   "name": "NBA: PHOENIX SUNS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PhoenixSuns.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607654,
+   "name": "NBA: PORTLAND TRAIL BLAZERS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PortlandTrailBlazers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633352,
+   "name": "NBA: PORTLAND TRAIL BLAZERS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PortlandTrailBlazers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633353,
+   "name": "NBA: PORTLAND TRAIL BLAZERS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "PortlandTrailBlazers.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607653,
+   "name": "NBA: SACRAMENTO KINGS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SacramentoKings.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633350,
+   "name": "NBA: SACRAMENTO KINGS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SacramentoKings.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633351,
+   "name": "NBA: SACRAMENTO KINGS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SacramentoKings.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607652,
+   "name": "NBA: SAN ANTONIO SPURS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SanAntonioSpurs.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633348,
+   "name": "NBA: SAN ANTONIO SPURS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SanAntonioSpurs.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633349,
+   "name": "NBA: SAN ANTONIO SPURS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "SanAntonioSpurs.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607651,
+   "name": "NBA: TORONTO RAPTORS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "TorontoRaptors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633346,
+   "name": "NBA: TORONTO RAPTORS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "TorontoRaptors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633347,
+   "name": "NBA: TORONTO RAPTORS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "TorontoRaptors.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607650,
+   "name": "NBA: UTAH JAZZ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "UtahJazz.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633344,
+   "name": "NBA: UTAH JAZZ SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "UtahJazz.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633345,
+   "name": "NBA: UTAH JAZZ ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "UtahJazz.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607649,
+   "name": "NBA: WASHINGTON WIZARDS",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "WashingtonWizards.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633342,
+   "name": "NBA: WASHINGTON WIZARDS SD",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "WashingtonWizards.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 633343,
+   "name": "NBA: WASHINGTON WIZARDS ᴴᴰ",
+   "category": "US| NBA TEAM PPV",
+   "old_epg_id": "",
+   "new_epg_id": "WashingtonWizards.nba",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 606170,
+   "name": "NFL  | 11 -",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL11.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 606169,
+   "name": "NFL  | 12 -",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL12.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 606168,
+   "name": "NFL  | 13 - SNF 8:20pm Chiefs at Seahawks",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL13.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 606167,
+   "name": "NFL  | 14 - MNF 8:15pm Cowboys at Eagles",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL14.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 606166,
+   "name": "NFL  | 15 -",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL15.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605196,
+   "name": "NHL | 01 - 7pm Kings at Rangers",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NHL01.v3",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605195,
+   "name": "NHL | 02 - 8:30pm Maple Leafs at Flames",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NHL02.v",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605194,
+   "name": "NHL | 03 - 9:30pm Red Wings at Oilers",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NHLAlt03.v3",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605192,
+   "name": "NHL | 05 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH5.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605191,
+   "name": "NHL | 06 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH6.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605190,
+   "name": "NHL | 07 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH7.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605189,
+   "name": "NHL | 08 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH8.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605188,
+   "name": "NHL | 09 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH9.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605187,
+   "name": "NHL | 10 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH10.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605186,
+   "name": "NHL | 11 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH11.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605185,
+   "name": "NHL | 12 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH12.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605184,
+   "name": "NHL | 13 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH13.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605183,
+   "name": "NHL | 14 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH14.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605182,
+   "name": "NHL | 15 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "MATCH15.NHL",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 605181,
+   "name": "NHL | 16 -",
+   "category": "US| NHL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFL16.us",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 326256,
+   "name": "NL: ESPN UHD",
+   "category": "NL| SPORT HD/4K",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 601197,
+   "name": "NL: NOS PAIS ᴿᴬᵂ ◉",
+   "category": "NL| SPORT HD/4K",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1537606,
+   "name": "NL: ZIGGO SPORT 6 ᴿᴬᵂ ◉",
+   "category": "NL| SPORT HD/4K",
+   "old_epg_id": "",
+   "new_epg_id": "Ziggo.Sport.6.nl",
+   "sources": [
+    "epgshare:epg_ripper_NL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1527598,
+   "name": "NOW: SKY SPORTS MAIN EVENT ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "UK| NOW TV SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsMainEvent.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 670264,
+   "name": "NZ: SKY ESPN 2 4K",
+   "category": "NZ| NEW ZEALAND ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "espn2.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 670265,
+   "name": "NZ: SKY ESPN 4K",
+   "category": "NZ| NEW ZEALAND ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "espn.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006100,
+   "name": "NZ: SKY NZ ESPN 2 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "espn2.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006101,
+   "name": "NZ: SKY NZ ESPN ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "espn.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006097,
+   "name": "NZ: SKY SPORT 1 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport1.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006124,
+   "name": "NZ: SKY SPORT 10 SELECT ᴿᴬᵂ",
+   "category": "NZ| NEW ZEALAND ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysportselect.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006096,
+   "name": "NZ: SKY SPORT 2 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport2.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006095,
+   "name": "NZ: SKY SPORT 3 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006094,
+   "name": "NZ: SKY SPORT 4 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport4.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006093,
+   "name": "NZ: SKY SPORT 5 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport5.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006092,
+   "name": "NZ: SKY SPORT 6 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport6.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006091,
+   "name": "NZ: SKY SPORT 7 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport7.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006090,
+   "name": "NZ: SKY SPORT 8 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport8.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006126,
+   "name": "NZ: SKY SPORT 8 ᴿᴬᵂ",
+   "category": "NZ| NEW ZEALAND ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport8.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006089,
+   "name": "NZ: SKY SPORT 9 ᴿᴬᵂ",
+   "category": "NZ| SKY SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport9.nz",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006109,
+   "name": "NZ: SKY SPORTS NZ 1 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport1.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006108,
+   "name": "NZ: SKY SPORTS NZ 2 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport2.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006107,
+   "name": "NZ: SKY SPORTS NZ 3 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport3.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006106,
+   "name": "NZ: SKY SPORTS NZ 4 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport4.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006105,
+   "name": "NZ: SKY SPORTS NZ 5 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport5.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006104,
+   "name": "NZ: SKY SPORTS NZ 6 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport6.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006103,
+   "name": "NZ: SKY SPORTS NZ 7 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport7.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006102,
+   "name": "NZ: SKY SPORTS NZ 9 ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysport9.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006112,
+   "name": "NZ: SKY SPORTS NZ PL ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysportpremierleague.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2006111,
+   "name": "NZ: SKY SPORTS NZ SELECT ᴴᴰ",
+   "category": "NZ| SKY SPORTS ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "skysportselect.nz",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1856325,
+   "name": "PH: BEIN SPORTS 1 ᴴᴰ",
+   "category": "PH| PHILIPINES ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BEIN.SPORTS.1.HD.ph",
+   "sources": [
+    "epgshare:epg_ripper_PH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1856324,
+   "name": "PH: BEIN SPORTS 2 ᴴᴰ",
+   "category": "PH| PHILIPINES ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "BEIN.SPORTS.2.HD.ph",
+   "sources": [
+    "epgshare:epg_ripper_PH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1548686,
+   "name": "PH: SOLAR SPORTS",
+   "category": "PH| PHILIPINES ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SOLAR.SPORTS.ph",
+   "sources": [
+    "epgshare:epg_ripper_PH1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 437739,
+   "name": "PK: PTV SPORTS",
+   "category": "ASIA| PAKISTAN",
+   "old_epg_id": "",
+   "new_epg_id": "PTV.Sports.pk",
+   "sources": [
+    "epgshare:epg_ripper_PK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 852125,
+   "name": "PK: PTV SPORTS 4K",
+   "category": "WT| WORLD CRICKET",
+   "old_epg_id": "",
+   "new_epg_id": "PTV.Sports.pk",
+   "sources": [
+    "epgshare:epg_ripper_PK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562572,
+   "name": "PL: CANAL+ EXTRA 1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.1.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562571,
+   "name": "PL: CANAL+ EXTRA 2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.2.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562570,
+   "name": "PL: CANAL+ EXTRA 3 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.3.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562569,
+   "name": "PL: CANAL+ EXTRA 4 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.4.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562568,
+   "name": "PL: CANAL+ EXTRA 5 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.5.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562567,
+   "name": "PL: CANAL+ EXTRA 6 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.6.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562566,
+   "name": "PL: CANAL+ EXTRA 7 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+.EXTRA.7.HD.pl",
+   "sources": [
+    "epgshare:epg_ripper_PL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562539,
+   "name": "PL: FIGHT KLUB ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Fightklub.pl",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562546,
+   "name": "PL: FIGHT KLUB ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Fightklub.pl",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537642,
+   "name": "PRIME: BEIN SPORTS 1 ᴿᴬᵂ",
+   "category": "AU| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "beINSports1.au",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537641,
+   "name": "PRIME: BEIN SPORTS 2 ᴿᴬᵂ",
+   "category": "AU| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "beINSports2.au",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537640,
+   "name": "PRIME: BEIN SPORTS 3 ᴿᴬᵂ",
+   "category": "AU| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "beINSports3.au",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1536899,
+   "name": "PRIME: CBS SPORTS GOLAZO NETWORK ᴿᴬᵂ",
+   "category": "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CBS.Sports.Golazo.Network.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1536800,
+   "name": "PRIME: FANDUEL SPORTS NETWORK DETROIT ᴿᴬᵂ",
+   "category": "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Detroit.HD.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537213,
+   "name": "PRIME: MORE THAN SPORTS TV ᴿᴬᵂ",
+   "category": "DE| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "More.than.Sports.TV.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1536557,
+   "name": "PRIME: NBC SPORTS NOW ᴿᴬᵂ",
+   "category": "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537415,
+   "name": "PRIME: PREMIER SPORTS 1 ᴿᴬᵂ",
+   "category": "UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "PremierSports1.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1537414,
+   "name": "PRIME: PREMIER SPORTS 2 ᴿᴬᵂ",
+   "category": "UK| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "PremierSports2.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523865,
+   "name": "PT: DAZN 1 SD",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.1.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523870,
+   "name": "PT: DAZN 1 ᴴᴰ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.1.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523860,
+   "name": "PT: DAZN 1 ᴿᴬᵂ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.1.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523864,
+   "name": "PT: DAZN 2 SD",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports2.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523869,
+   "name": "PT: DAZN 2 ᴴᴰ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports2.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523859,
+   "name": "PT: DAZN 2 ᴿᴬᵂ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports2.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523863,
+   "name": "PT: DAZN 3 SD",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports3.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523868,
+   "name": "PT: DAZN 3 ᴴᴰ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports3.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523858,
+   "name": "PT: DAZN 3 ᴿᴬᵂ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports3.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523862,
+   "name": "PT: DAZN 4 SD",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.4.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523867,
+   "name": "PT: DAZN 4 ᴴᴰ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.4.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523857,
+   "name": "PT: DAZN 4 ᴿᴬᵂ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.4.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 386457,
+   "name": "PT: DAZN 5 4K",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523861,
+   "name": "PT: DAZN 5 SD",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523866,
+   "name": "PT: DAZN 5 ᴴᴰ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1523856,
+   "name": "PT: DAZN 5 ᴿᴬᵂ",
+   "category": "PT| DAZN EXCLUSIVE ᴴᴰ/ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 589151,
+   "name": "PT: SPORT TV 1 4K",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV1.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 589152,
+   "name": "PT: SPORT TV 2 4K",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV2.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 589153,
+   "name": "PT: SPORT TV 3 HD",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV3.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 589154,
+   "name": "PT: SPORT TV 5 HD",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV5.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 589155,
+   "name": "PT: SPORT TV 6 HD",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SportTV6.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1602202,
+   "name": "PT: SPORT TV 7 4K",
+   "category": "PT| DESPORTO",
+   "old_epg_id": "",
+   "new_epg_id": "SportTVPlus.pt",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562909,
+   "name": "RO: PRIMA SPORT PPV1 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Prima.Sport.PPV1.ro",
+   "sources": [
+    "epgshare:epg_ripper_RO1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562908,
+   "name": "RO: PRIMA SPORT PPV2 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Prima.Sport.PPV2.ro",
+   "sources": [
+    "epgshare:epg_ripper_RO1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562907,
+   "name": "RO: PRIMA SPORT PPV3 ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "Prima.Sport.PPV3.ro",
+   "sources": [
+    "epgshare:epg_ripper_RO1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 532420,
+   "name": "SKYGO: SKY SPORT AUSTRIA 1 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport1.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 532419,
+   "name": "SKYGO: SKY SPORT AUSTRIA 2 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport2.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 835809,
+   "name": "SKYGO: SKY SPORT AUSTRIA 3 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport3.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 835808,
+   "name": "SKYGO: SKY SPORT AUSTRIA 4 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySport4.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 835807,
+   "name": "SKYGO: SKY SPORT AUSTRIA 5 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.5.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 835806,
+   "name": "SKYGO: SKY SPORT AUSTRIA 6 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.6.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 835805,
+   "name": "SKYGO: SKY SPORT AUSTRIA 7 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Austria.7.HD.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 486676,
+   "name": "SKYGO: SKY SPORT PREMIER LEAGUE 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Premier.League.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 486675,
+   "name": "SKYGO: SKY SPORT PREMIER LEAGUE HD",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sport.Premier.League.de",
+   "sources": [
+    "epgshare:epg_ripper_DE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 486668,
+   "name": "SKYGO: SKY SPORT TENNIS 4K",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportTennis.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 486667,
+   "name": "SKYGO: SKY SPORT TENNIS HD",
+   "category": "DE| SKY GO SPORT VIP",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportTennis.de",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607097,
+   "name": "SPFL: ABERDEEN FC (REDS TV)",
+   "category": "UK| SPFL/SCOTTISH PPV",
+   "old_epg_id": "",
+   "new_epg_id": "Aberdeen.spfl",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607105,
+   "name": "SPFL: RANGERS TV",
+   "category": "UK| SPFL/SCOTTISH PPV",
+   "old_epg_id": "",
+   "new_epg_id": "Rangers.spfl",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 4334,
+   "name": "SPO: Al Ahly TV 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Al.Ahly.TV.HD.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 3238,
+   "name": "SPO: Dubai Racing 2 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Dubai.Racing.2.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 4199,
+   "name": "SPO: Dubai Racing 3 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Dubai.Racing.3.sa",
+   "sources": [
+    "epgshare:epg_ripper_SA1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 3245,
+   "name": "SPO: Jordan Sport 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Jordan.Sport.HD.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 498888,
+   "name": "SPO: Jordan Sport HD",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Jordan.Sport.HD.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 4354,
+   "name": "SPO: Kuwait Sports 2 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 212651,
+   "name": "SPO: Libya Sport 2 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Libya.Sport.2.HD.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 499082,
+   "name": "SPO: Libya Sport 2 HD",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Libya.Sport.2.HD.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 3161,
+   "name": "SPO: Nile Sport",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Nile.Sport.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 4186,
+   "name": "SPO: ON SPORT 4K",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 100462,
+   "name": "SPO: ON SPORT MAX 4K ⁽ᴮᴷ⁾",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 414814,
+   "name": "SPO: ON SPORT MAX SD ◉",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 414813,
+   "name": "SPO: ON SPORT SD ◉",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 3265,
+   "name": "SPO: Palestine Sport HD",
+   "category": "AR| ARABIC SPORT 4K ▶ رياضه ⚽️",
+   "old_epg_id": "",
+   "new_epg_id": "Palestine.Sport.ae",
+   "sources": [
+    "epgshare:epg_ripper_AE1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 595835,
+   "name": "UK: BEIN SPORTS AU 1 ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 595833,
+   "name": "UK: BEIN SPORTS AU 3 ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 588058,
+   "name": "UK: CHELSEA TV ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 588056,
+   "name": "UK: LFC TV ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "LFCTV.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588057,
+   "name": "UK: LFC TV ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "LFCTV.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588059,
+   "name": "UK: MANCHESTER UNITED ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 950400,
+   "name": "UK: SKY SPORTS 1 ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.Ultra.HD.1.uk",
+   "sources": [
+    "epgshare:epg_ripper_UK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 950399,
+   "name": "UK: SKY SPORTS 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.Ultra.HD.2.uk",
+   "sources": [
+    "epgshare:epg_ripper_UK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 950401,
+   "name": "UK: SKY SPORTS DARTS  ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsF1.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588071,
+   "name": "UK: SKY SPORTS PL ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "SkySportsPremierLeague.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 588045,
+   "name": "UK: SKY SPORTS PL ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsPremierLeague.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 706975,
+   "name": "UK: SKY SPORTS TENNIS HEVC 4K",
+   "category": "UK| SPORT ʰᵉᵛᶜ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsTennis.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 706974,
+   "name": "UK: SKY SPORTS TENNIS HEVC HD",
+   "category": "UK| SPORT ʰᵉᵛᶜ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsTennis.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707006,
+   "name": "UK: SKY SPORTS TENNIS SD",
+   "category": "UK| SPORT SD",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsTennis.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707004,
+   "name": "UK: SKY SPORTS TENNIS ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "SkySportsTennis.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 707005,
+   "name": "UK: SKY SPORTS TENNIS ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsTennis.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1069751,
+   "name": "UK: TNT SPORT ULTIMATE ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsUltimate.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2048952,
+   "name": "UK: TNT SPORTS 6 ᴴᴰ",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports6.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607051,
+   "name": "UK: TNT SPORTS BOX OFFICE 4K",
+   "category": "UK| PPV EVENT",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsBoxOffice.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607054,
+   "name": "UK: TNT SPORTS BOX OFFICE HD",
+   "category": "UK| PPV EVENT",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsBoxOffice.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607052,
+   "name": "UK: TNT SPORTS BOX OFFICE HEVC",
+   "category": "UK| PPV EVENT",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsBoxOffice.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 607053,
+   "name": "UK: TNT SPORTS BOX OFFICE SD",
+   "category": "UK| PPV EVENT",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsBoxOffice.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 587961,
+   "name": "UK: UFC ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 1824605,
+   "name": "US: ALTITUDE SPORTS 2 HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Altitude.Sports.2.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 832054,
+   "name": "US: BILLIARD TV",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Billiard.TV.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325021,
+   "name": "US: ESPN 2 HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN2.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 434360,
+   "name": "US: ESPN U HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPNU.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325048,
+   "name": "US: FIGHT NETWORK HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Fight.Network.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429585,
+   "name": "US: FOX SPORTS 2",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FoxSports2.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325071,
+   "name": "US: MARQUEE SPORTS NETWORK HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Marquee.Sports.Network.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820218,
+   "name": "US: NBC SPORTS BAY AREA (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsBayArea.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820199,
+   "name": "US: NBC SPORTS BAY AREA (D) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsBayArea.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820201,
+   "name": "US: NBC SPORTS BAY AREA (S) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsBayArea.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820258,
+   "name": "US: NBC SPORTS BAY AREA PLUS (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Bay.Area.Plus.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820217,
+   "name": "US: NBC SPORTS BOSTON (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Boston.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820198,
+   "name": "US: NBC SPORTS BOSTON (D) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Boston.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820216,
+   "name": "US: NBC SPORTS CALIFORNIA (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsCalifornia.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820197,
+   "name": "US: NBC SPORTS CALIFORNIA (D) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsCalifornia.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820215,
+   "name": "US: NBC SPORTS CALIFORNIA PLUS (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.California.Plus.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820317,
+   "name": "US: NBC SPORTS CHICAGO (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsChicago.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1819948,
+   "name": "US: NBC SPORTS NOW (A) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820288,
+   "name": "US: NBC SPORTS NOW (S) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1520115,
+   "name": "US: NBC SPORTS NOW ᴿᴬᵂ",
+   "category": "US| PEACOCK ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820196,
+   "name": "US: NBC SPORTS PHILADELPHIA (D) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Philadelphia.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820200,
+   "name": "US: NBC SPORTS PHILADELPHIA PLUS (D) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Philadelphia.Plus.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1031378,
+   "name": "US: NFL NETWORK ᴴᴰ",
+   "category": "US| NFL PPV",
+   "old_epg_id": "",
+   "new_epg_id": "NFLNetwork.us",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 436114,
+   "name": "US: SHOP LC 4K",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Shop.LC.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 595834,
+   "name": "Uk: BEIN SPORTS AU 2 ᴴᴰ ◉",
+   "category": "UK| SPORT ᴴᴰ",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 301909,
+   "name": "VIP: AD SPORTS 3 HD",
+   "category": "AR| STARZPLAY SPORT ⁸ᴷ & ⁴ᴷ ⚽",
+   "old_epg_id": "TS",
+   "new_epg_id": "",
+   "sources": [
+    "channel-list-bot:blank-catchall"
+   ],
+   "kind": "blank-catchall"
+  },
+  {
+   "stream_id": 2096830,
+   "name": "VIP: ADRENALINA SPORTS NETWORK",
+   "category": "MX| MEXICO ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "ADRENALINA.SPORTS.NETWORK.HD.uy",
+   "sources": [
+    "epgshare:epg_ripper_UY1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686953,
+   "name": "VIP: CANAL+ LIVE 1 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.1.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686935,
+   "name": "VIP: CANAL+ LIVE 1 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.1.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686945,
+   "name": "VIP: CANAL+ LIVE 10 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.10.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686926,
+   "name": "VIP: CANAL+ LIVE 10 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.10.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686944,
+   "name": "VIP: CANAL+ LIVE 11 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.11.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686925,
+   "name": "VIP: CANAL+ LIVE 11 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.11.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686943,
+   "name": "VIP: CANAL+ LIVE 12 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.12.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686924,
+   "name": "VIP: CANAL+ LIVE 12 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.12.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686942,
+   "name": "VIP: CANAL+ LIVE 13 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.13.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686923,
+   "name": "VIP: CANAL+ LIVE 13 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.13.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686941,
+   "name": "VIP: CANAL+ LIVE 14 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.14.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686922,
+   "name": "VIP: CANAL+ LIVE 14 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.14.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686940,
+   "name": "VIP: CANAL+ LIVE 15 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.15.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686921,
+   "name": "VIP: CANAL+ LIVE 15 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.15.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686939,
+   "name": "VIP: CANAL+ LIVE 16 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.16.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686920,
+   "name": "VIP: CANAL+ LIVE 16 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.16.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686938,
+   "name": "VIP: CANAL+ LIVE 17 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.17.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686919,
+   "name": "VIP: CANAL+ LIVE 17 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.17.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686937,
+   "name": "VIP: CANAL+ LIVE 18 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.18.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686918,
+   "name": "VIP: CANAL+ LIVE 18 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.18.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686936,
+   "name": "VIP: CANAL+ LIVE 19 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.19.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686917,
+   "name": "VIP: CANAL+ LIVE 19 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.19.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686952,
+   "name": "VIP: CANAL+ LIVE 2 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686934,
+   "name": "VIP: CANAL+ LIVE 2 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.2.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686951,
+   "name": "VIP: CANAL+ LIVE 3 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686933,
+   "name": "VIP: CANAL+ LIVE 3 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686932,
+   "name": "VIP: CANAL+ LIVE 4 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686950,
+   "name": "VIP: CANAL+ LIVE 5 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.5.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686931,
+   "name": "VIP: CANAL+ LIVE 5 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.5.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686949,
+   "name": "VIP: CANAL+ LIVE 6 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.6.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686930,
+   "name": "VIP: CANAL+ LIVE 6 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.6.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686948,
+   "name": "VIP: CANAL+ LIVE 7 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.7.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686929,
+   "name": "VIP: CANAL+ LIVE 7 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.7.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686947,
+   "name": "VIP: CANAL+ LIVE 8 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.8.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686928,
+   "name": "VIP: CANAL+ LIVE 8 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.8.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686946,
+   "name": "VIP: CANAL+ LIVE 9 ᴴᴰ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.9.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686927,
+   "name": "VIP: CANAL+ LIVE 9 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "CANAL+LIVE.9.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688730,
+   "name": "VIP: DAZN 1 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.1.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688729,
+   "name": "VIP: DAZN 1 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.1.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688728,
+   "name": "VIP: DAZN 2 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports2.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688727,
+   "name": "VIP: DAZN 2 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports2.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688726,
+   "name": "VIP: DAZN 3 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports3.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688725,
+   "name": "VIP: DAZN 3 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "ElevenSports3.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688724,
+   "name": "VIP: DAZN 4 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.4.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688723,
+   "name": "VIP: DAZN 4 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.4.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688722,
+   "name": "VIP: DAZN 5 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688721,
+   "name": "VIP: DAZN 5 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "DAZN.5.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2096287,
+   "name": "VIP: FOX SPORTS PREMIUM HD",
+   "category": "MX| MEXICO ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "FOX.SPORTS.PREMIUM.mx",
+   "sources": [
+    "epgshare:epg_ripper_MX1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290265,
+   "name": "VIP: LFC TV SD",
+   "category": "UK| SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "LFCTV.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290299,
+   "name": "VIP: LFC TV ᴴᴰ",
+   "category": "UK| SPORT ᴴᴰ ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "LFCTV.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290225,
+   "name": "VIP: LFC TV ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "LFCTV.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290298,
+   "name": "VIP: MUTV ᴴᴰ",
+   "category": "UK| SPORT ᴴᴰ ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "MUTV.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290230,
+   "name": "VIP: PREMIER SPORT 1 ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "PremierSports1.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686826,
+   "name": "VIP: RMC SPORT LIVE 3 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.3.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686825,
+   "name": "VIP: RMC SPORT LIVE 4 ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Sport.Live.4.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1686835,
+   "name": "VIP: RMC TALK INFO ᴿᴬᵂ",
+   "category": "FR| FRANCE SPORT ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "RMC.Talk.Info.fr",
+   "sources": [
+    "epgshare:epg_ripper_FR1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290271,
+   "name": "VIP: SKY SPORTS + SD",
+   "category": "UK| SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290250,
+   "name": "VIP: SKY SPORTS + SD ʰᵉᵛᶜ",
+   "category": "UK| SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290305,
+   "name": "VIP: SKY SPORTS + ᴴᴰ",
+   "category": "UK| SPORT ᴴᴰ ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290285,
+   "name": "VIP: SKY SPORTS + ᴴᴰ ʰᵉᵛᶜ",
+   "category": "UK| SPORT ᴴᴰ ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290231,
+   "name": "VIP: SKY SPORTS + ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290211,
+   "name": "VIP: SKY SPORTS + ᴿᴬᵂ ʰᵉᵛᶜ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290198,
+   "name": "VIP: SKY SPORTS + ᴿᴬᵂ ᴿᴬᵂ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsArena.uk",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290246,
+   "name": "VIP: SKY SPORTS 1 ⁴ᵏ & ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.Ultra.HD.1.uk",
+   "sources": [
+    "epgshare:epg_ripper_UK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2095815,
+   "name": "VIP: SKY SPORTS 16",
+   "category": "MX| MEXICO ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.16.mx",
+   "sources": [
+    "epgshare:epg_ripper_MX1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290245,
+   "name": "VIP: SKY SPORTS 2 ⁴ᵏ & ³⁸⁴⁰ᴾ",
+   "category": "UK| SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.Ultra.HD.2.uk",
+   "sources": [
+    "epgshare:epg_ripper_UK1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2095813,
+   "name": "VIP: SKY SPORTS 24",
+   "category": "MX| MEXICO ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "Sky.Sports.24.mx",
+   "sources": [
+    "epgshare:epg_ripper_MX1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688742,
+   "name": "VIP: SPORT TV 1 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV1.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688741,
+   "name": "VIP: SPORT TV 1 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV1.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688740,
+   "name": "VIP: SPORT TV 2 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV2.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688739,
+   "name": "VIP: SPORT TV 2 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV2.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688738,
+   "name": "VIP: SPORT TV 3 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV3.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688737,
+   "name": "VIP: SPORT TV 3 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV3.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688736,
+   "name": "VIP: SPORT TV 4 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV4.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688735,
+   "name": "VIP: SPORT TV 4 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV4.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688734,
+   "name": "VIP: SPORT TV 5 ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV5.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688733,
+   "name": "VIP: SPORT TV 5 ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SPORT.TV5.HD.pt",
+   "sources": [
+    "epgshare:epg_ripper_PT1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688744,
+   "name": "VIP: SPORT TV+ ᴴᴰ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SportTVPlus.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1688743,
+   "name": "VIP: SPORT TV+ ᴿᴬᵂ",
+   "category": "PT| DESPORTO ⱽᴵᴾ ᴿᴬᵂ",
+   "old_epg_id": "",
+   "new_epg_id": "SportTVPlus.pt",
+   "sources": [
+    "channel-list-bot:strong"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290340,
+   "name": "VIP: TNT SPORT 10  SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports10.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290357,
+   "name": "VIP: TNT SPORT 10 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports10.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290362,
+   "name": "VIP: TNT SPORT 5 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports5.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290345,
+   "name": "VIP: TNT SPORT 5 SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports5.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290361,
+   "name": "VIP: TNT SPORT 6 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports6.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290344,
+   "name": "VIP: TNT SPORT 6 SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports6.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290360,
+   "name": "VIP: TNT SPORT 7 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports7.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290343,
+   "name": "VIP: TNT SPORT 7 SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports7.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290359,
+   "name": "VIP: TNT SPORT 8 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports8.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290342,
+   "name": "VIP: TNT SPORT 8 SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports8.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290358,
+   "name": "VIP: TNT SPORT 9 SD",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports9.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290341,
+   "name": "VIP: TNT SPORT 9 SD ᴿᴬᵂ",
+   "category": "UK| TNT SPORT SD ⱽᴵᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSports9.uk",
+   "sources": [
+    "channel-list-bot:hand-table"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1290338,
+   "name": "VIP: TNT SPORTS ULTIMATE ⁴ᵏ & ³⁸⁴⁰ᴾ",
+   "category": "UK| TNT SPORT ᴿᴬᵂ ⱽᴵᴾ ᴰᴼᴸᴮʸ ᴬᵁᴰᴵᴼ",
+   "old_epg_id": "",
+   "new_epg_id": "TNTSportsUltimate.uk",
+   "sources": [
+    "channel-list-bot:a-list"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2044646,
+   "name": "US: (GT) MSG (Zone3) ᴴᴰ",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MSG.Zone.3.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2044644,
+   "name": "US: (GT) MSG (Zone1) ᴴᴰ",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MSG.Zone.1.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2044647,
+   "name": "US: (GT) MSGSN (Zone1) ᴴᴰ",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MSG.Sportsnet.Zone.1.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2044650,
+   "name": "US: (GT) Yes Network Overflow ᴴᴰ",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Yes.Network.Overflow.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2044651,
+   "name": "US: (GT) Yes Network ᴴᴰ",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "YESNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 648290,
+   "name": "US: CBS SPORTS GALAZO NETWORK 4K",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CBS.Sports.Golazo.Network.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1283834,
+   "name": "US: FANDUEL SPORTS SUN HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Fanduel.Sports.Sun.HD.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 751664,
+   "name": "US: MASSN 2 HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MASN2.-.Mid.Atlantic.Sports.Network.2.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 751663,
+   "name": "US: MASSN HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MASN.-.Mid.Atlantic.Sports.Network.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1965755,
+   "name": "US: SPACE CITY HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Space.City.Home.Network.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325051,
+   "name": "US: SPORTSNET LA LAKERS HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "SpectrumSportsNetLALakers.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325066,
+   "name": "US: NBC SPORTS NORTHWEST",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Northwest.Streaming.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325049,
+   "name": "US: MLB STRIKE ZONE HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MLBStrikeZone.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 325039,
+   "name": "US: FOX SPORTS OKLAHOMA HD",
+   "category": "US| SPORT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Oklahoma.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429544,
+   "name": "US: FOX SPORTS YES NETWORK HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "YESNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429545,
+   "name": "US: FOX SPORTS WISCONSIN HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Wisconsin.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429546,
+   "name": "US: FOX SPORTS WEST HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.West.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429548,
+   "name": "US: FOX SPORTS SUN HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Fanduel.Sports.Sun.HD.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429551,
+   "name": "US: FOX SPORTS SOUTHWEST HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Southwest.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429555,
+   "name": "US: FOX SPORTS SAN DIEGO HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.San.Diego.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429558,
+   "name": "US: FOX SPORTS NORTH HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.North.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429562,
+   "name": "US: FOX SPORTS KANSAS CITY HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Midwest.-.Kansas.City.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429563,
+   "name": "US: FOX SPORTS FLORIDA HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Florida.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429567,
+   "name": "US: FOX SPORTS WEST HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.West.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429569,
+   "name": "US: FOX SPORTS SUN HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Fanduel.Sports.Sun.HD.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429570,
+   "name": "US: FOX SPORTS SOUTH WEST HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Southwest.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429573,
+   "name": "US: FOX SPORTS SAN DIEGO HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.San.Diego.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429574,
+   "name": "US: FOX SPORTS PRIME TICKET HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.SoCal.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429575,
+   "name": "US: FOX SPORTS NORTH HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.North.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429577,
+   "name": "US: FOX SPORTS FLORIDA HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Florida.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 429578,
+   "name": "US: FOX SPORTS DETROIT HD",
+   "category": "US| FOX ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FanDuel.Sports.Network.Detroit.HD.us",
+   "sources": [
+    "epgshare:epg_ripper_FANDUEL1"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1820219,
+   "name": "US: NBC SPORTS NOW (PC) ᴿᴬᵂ",
+   "category": "US| NBC ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476225,
+   "name": "RK: NBC SPORTS NOW ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476256,
+   "name": "RK: MSG SPORTS ZONE ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "MSG.SportsZone.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476381,
+   "name": "RK: FUBO SPORTS NETWORK ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FuboSportsNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476445,
+   "name": "RK: ESPN8 THE OCHO ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN8.The.Ocho.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476505,
+   "name": "RK: CBS SPORTS HQ ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CBSSportsHQ.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476506,
+   "name": "RK: CBS SPORTS GOLAZO NETWORK ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CBS.Sports.Golazo.Network.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1476553,
+   "name": "RK: BEIN SPORTS XTRA ᴿᴬᵂ",
+   "category": "US| ROKU ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "US BeIN Sports Xtra HD (D)",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 436544,
+   "name": "US: CHICAGO SPORTS NETWORK 4K",
+   "category": "US| ENTERTAINMENT ᴴᴰ/ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ChicagoSportsNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161752,
+   "name": "TV: WILLOW SPORTS ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Willow.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161900,
+   "name": "TV: NBC SPORTS NOW ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161902,
+   "name": "TV: NBC SPORTS CALIFORNIA PLUS ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.California.Plus.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161903,
+   "name": "TV: NBC SPORTS BOSTON ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Boston.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161905,
+   "name": "TV: NBC SPORTS BAY AREA ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBCSportsBayArea.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2161907,
+   "name": "TV: NBA TV ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162002,
+   "name": "TV: FOX SPORTS 2 ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FoxSports2.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162003,
+   "name": "TV: FOX SPORTS 1 ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FoxSports1.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162018,
+   "name": "TV: ESPNU ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPNU.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162019,
+   "name": "TV: ESPNEWS ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPNNews.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162020,
+   "name": "TV: ESPN8: THE OCHO ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN8.The.Ocho.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162021,
+   "name": "TV: ESPN2 ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN2.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162029,
+   "name": "TV: ESPN ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162084,
+   "name": "TV: CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CHSN.Plus.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162085,
+   "name": "TV: CHICAGO SPORTS NETWORK ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ChicagoSportsNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162087,
+   "name": "TV: CBS SPORTS NETWORK ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "CBSSportsNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162108,
+   "name": "TV: BEIN SPORTS XTRA ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "US BeIN Sports Xtra HD (D)",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162129,
+   "name": "TV: ALTITUDE SPORTS ᴿᴬᵂ",
+   "category": "US| TV ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "AltitudeSports.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1536581,
+   "name": "PRIME: NBA TV HDTV ᴿᴬᵂ",
+   "category": "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1536816,
+   "name": "PRIME: ESPN OCHO ᴿᴬᵂ",
+   "category": "US| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN8.The.Ocho.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162517,
+   "name": "AT&T: WILLOW SPORTS ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "Willow.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162599,
+   "name": "AT&T: THE NBA CHANNEL ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162830,
+   "name": "AT&T: NBC SPORTS NOW ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBC.Sports.Now.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162832,
+   "name": "AT&T: NBA TV ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2162833,
+   "name": "AT&T: NBA TV ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "NBAtv.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163028,
+   "name": "AT&T: FUBO SPORTS NETWORK ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FuboSportsNetwork.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163035,
+   "name": "AT&T: FOX SPORTS 2 ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FoxSports2.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163036,
+   "name": "AT&T: FOX SPORTS 1 ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "FoxSports1.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163091,
+   "name": "AT&T: ESPNU ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPNU.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163092,
+   "name": "AT&T: ESPNEWS ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPNNews.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163093,
+   "name": "AT&T: ESPN2 ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN2.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163094,
+   "name": "AT&T: ESPN DEPORTES ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN.Deportes.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163095,
+   "name": "AT&T: ESPN ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "ESPN.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163256,
+   "name": "AT&T: BEIN SPORTS XTRA ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "US BeIN Sports Xtra HD (D)",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163257,
+   "name": "AT&T: BEIN SPORTS EN ESPAÑOL ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.Sports.En.Español.HD.us2",
+   "sources": [
+    "epgshare:epg_ripper_US2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 2163264,
+   "name": "AT&T: BEIN SPORTS ᴿᴬᵂ",
+   "category": "US| AT&T ᴿᴬᵂ ⁶⁰ᶠᵖˢ",
+   "old_epg_id": "",
+   "new_epg_id": "beINSports.us",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 996822,
+   "name": "CA EN: ROGERS SPORTSNET ONE ᴴᴰ",
+   "category": "CA| ROGERS SUPER SPORTS PACK EN",
+   "old_epg_id": "",
+   "new_epg_id": "Sportsnet.One.HD.ca2",
+   "sources": [
+    "epgshare:epg_ripper_CA2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 414074,
+   "name": "CA EN: THE FIGHT NETWORK HD",
+   "category": "CA| SPORTS EN",
+   "old_epg_id": "",
+   "new_epg_id": "FightNetwork.ca",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 746363,
+   "name": "CA EN: SPORTSNET WEST ᴿᴬᵂ",
+   "category": "CA| SPORTS EN",
+   "old_epg_id": "",
+   "new_epg_id": "Sportsnet.West.HD.ca2",
+   "sources": [
+    "epgshare:epg_ripper_CA2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 414163,
+   "name": "CA EN: GOLF CHANNEL HD",
+   "category": "CA| SPORTS EN",
+   "old_epg_id": "",
+   "new_epg_id": "Golf.Channel.HD.ca2",
+   "sources": [
+    "epgshare:epg_ripper_CA2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 414148,
+   "name": "CA EN: BEIN SPORTS HD",
+   "category": "CA| SPORTS EN",
+   "old_epg_id": "",
+   "new_epg_id": "beIN.Sports.HD.(Canada).ca2",
+   "sources": [
+    "epgshare:epg_ripper_CA2"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1562530,
+   "name": "UK: SKY SPORT PLUS ᴿᴬᵂ",
+   "category": "8K| SPORT ON AIR ⁸ᴷ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsPlus.uk",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  },
+  {
+   "stream_id": 1544243,
+   "name": "4K: SKY SPORTS F1 ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "category": "4K| ᵁᴴᴰ ³⁸⁴⁰ᴾ",
+   "old_epg_id": "",
+   "new_epg_id": "SkySportsF1.uk",
+   "sources": [
+    "existing-guide"
+   ],
+   "kind": "fill"
+  }
+ ]
+}
